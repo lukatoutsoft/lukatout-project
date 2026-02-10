@@ -1,0 +1,25 @@
+# Frappe/Bench
+frappe-bench/env/
+frappe-bench/logs/
+frappe-bench/sites/*/private/
+frappe-bench/sites/*/public/files/
+frappe-bench/sites/*/site_config.json
+frappe-bench/sites/common_site_config.json
+frappe-bench/config/
+frappe-bench/archived/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+*.egg
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+*.log
+*.swp
